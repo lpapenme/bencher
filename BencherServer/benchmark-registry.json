@@ -2,2511 +2,5384 @@
   "lasso-dna": {
     "port": 50053,
     "dimensions": 180,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-simple": {
     "port": 50053,
     "dimensions": 60,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-medium": {
     "port": 50053,
     "dimensions": 100,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-high": {
     "port": 50053,
     "dimensions": 300,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-hard": {
     "port": 50053,
     "dimensions": 1000,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-leukemia": {
     "port": 50053,
     "dimensions": 7129,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-rcv1": {
     "port": 50053,
     "dimensions": 47236,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-diabetes": {
     "port": 50053,
     "dimensions": 8,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "lasso-breastcancer": {
     "port": 50053,
     "dimensions": 10,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "mopta08": {
     "port": 50054,
     "dimensions": 124,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "mopta08-constrained": {
     "port": 50054,
     "dimensions": 124,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "constraints": [
+      {
+        "name": "g0",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g1",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g2",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g3",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g4",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g5",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g6",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g7",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g8",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g9",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g10",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g11",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g12",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g13",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g14",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g15",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g16",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g17",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g18",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g19",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g20",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g21",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g22",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g23",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g24",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g25",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g26",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g27",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g28",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g29",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g30",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g31",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g32",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g33",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g34",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g35",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g36",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g37",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g38",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g39",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g40",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g41",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g42",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g43",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g44",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g45",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g46",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g47",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g48",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g49",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g50",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g51",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g52",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g53",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g54",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g55",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g56",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g57",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g58",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g59",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g60",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g61",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g62",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g63",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g64",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g65",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g66",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g67",
+        "type": "inequality",
+        "upper": 0.0
+      }
+    ]
   },
   "pestcontrol": {
     "port": 50054,
     "dimensions": 25,
-    "type": "purely_categorical"
+    "type": "purely_categorical",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "gramacy": {
     "port": 50054,
     "dimensions": 2,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "constraints": [
+      {
+        "name": "g0",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g1",
+        "type": "inequality",
+        "upper": 0.0
+      }
+    ]
   },
   "maxsat60": {
     "port": 50055,
     "dimensions": 60,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "maxsat125": {
     "port": 50055,
     "dimensions": 125,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "robotpushing": {
     "port": 50056,
     "dimensions": 14,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "rover": {
     "port": 50056,
     "dimensions": 60,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "lunarlander": {
     "port": 50057,
     "dimensions": 12,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "mujoco-ant": {
     "port": 50057,
     "dimensions": 888,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "mujoco-hopper": {
     "port": 50057,
     "dimensions": 33,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "mujoco-walker": {
     "port": 50057,
     "dimensions": 102,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "mujoco-halfcheetah": {
     "port": 50057,
     "dimensions": 102,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "mujoco-swimmer": {
     "port": 50057,
     "dimensions": 16,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "mujoco-humanoid": {
     "port": 50057,
     "dimensions": 6392,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "stochastic": true
   },
   "svm": {
     "port": 50058,
     "dimensions": 388,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "svmmixed": {
     "port": 50058,
     "dimensions": 53,
-    "type": "mixed"
+    "type": "mixed",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-sphere": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-ellipsoid": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-rastrigin": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-buecherastrigin": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-linearslope": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-attractivesector": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-stepellipsoid": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-rosenbrock": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-rosenbrockrotated": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-ellipsoidrotated": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-discus": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-bentcigar": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-sharpridge": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-differentpowers": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-rastriginrotated": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-weierstrass": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-schaffers10": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-schaffers1000": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-griewankrosenbrock": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-schwefel": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-gallagher101": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-gallagher21": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-katsuura": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "bbob-lunacekbirastrigin": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_continuous"
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemax": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingones": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-linear": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemaxdummy1": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemaxdummy2": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemaxneutrality": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemaxepistasis": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemaxruggedness1": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemaxruggedness2": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-onemaxruggedness3": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingonesdummy1": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingonesdummy2": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingonesneutrality": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingonesepistasis": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingonesruggedness1": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingonesruggedness2": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-leadingonesruggedness3": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-labs": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-isingring": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-isingtorus": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-isingtriangular": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-mis": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-nqueens": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-concatenatedtrap": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "pbo-nklandscapes": {
     "port": 50059,
     "dimensions": null,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "graph-maxcut2000": {
     "port": 50059,
     "dimensions": 800,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "graph-maxcut2001": {
     "port": 50059,
     "dimensions": 800,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "graph-maxcut2002": {
     "port": 50059,
     "dimensions": 800,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "graph-maxcut2003": {
     "port": 50059,
     "dimensions": 800,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "graph-maxcut2004": {
     "port": 50059,
     "dimensions": 800,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "graph-maxcoverage2100": {
     "port": 50059,
     "dimensions": 450,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "graph-maxcoverage2101": {
     "port": 50059,
     "dimensions": 450,
-    "type": "purely_binary"
+    "type": "purely_binary",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221008_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221008_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221008_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221008_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221008_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221008_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221009_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221009_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221009_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221009_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221009_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221009_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221010_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221010_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221010_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221010_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221010_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221010_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221011_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221011_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221011_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221011_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221011_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221011_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221012_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221012_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221012_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221012_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221012_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221012_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221013_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221013_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221013_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221013_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221013_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221013_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221014_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221014_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221014_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221014_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221014_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221014_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221015_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221015_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221015_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221015_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221015_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221015_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221016_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221016_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221016_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221016_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221016_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221016_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221017_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221017_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221017_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221017_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221017_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221017_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221018_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221018_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221018_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221018_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221018_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221018_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221019_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221019_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221019_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221019_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221019_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221019_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221020_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221020_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221020_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221020_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221020_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221020_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221021_06-07_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221021_06-07_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221021_08-09_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221021_08-09_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221021_17-18_count": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "1ramp_221021_17-18_speed": {
     "port": 50060,
     "dimensions": 3,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221008_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221008_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221008_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221008_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221008_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221008_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221009_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221009_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221009_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221009_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221009_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221009_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221010_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221010_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221010_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221010_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221010_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221010_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221011_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221011_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221011_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221011_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221011_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221011_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221012_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221012_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221012_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221012_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221012_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221012_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221013_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221013_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221013_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221013_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221013_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221013_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221014_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221014_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221014_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221014_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221014_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221014_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221015_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221015_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221015_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221015_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221015_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221015_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221016_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221016_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221016_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221016_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221016_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221016_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221017_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221017_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221017_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221017_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221017_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221017_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221018_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221018_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221018_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221018_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221018_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221018_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221019_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221019_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221019_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221019_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221019_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221019_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221020_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221020_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221020_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221020_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221020_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221020_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221021_06-07_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221021_06-07_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221021_08-09_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221021_08-09_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221021_17-18_count": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "2corridor_221021_17-18_speed": {
     "port": 50060,
     "dimensions": 21,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221008_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221008_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221008_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221008_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221008_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221008_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221009_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221009_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221009_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221009_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221009_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221009_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221010_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221010_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221010_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221010_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221010_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221010_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221011_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221011_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221011_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221011_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221011_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221011_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221012_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221012_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221012_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221012_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221012_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221012_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221013_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221013_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221013_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221013_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221013_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221013_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221014_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221014_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221014_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221014_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221014_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221014_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221015_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221015_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221015_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221015_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221015_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221015_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221016_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221016_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221016_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221016_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221016_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221016_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221017_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221017_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221017_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221017_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221017_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221017_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221018_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221018_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221018_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221018_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221018_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221018_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221019_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221019_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221019_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221019_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221019_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221019_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221020_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221020_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221020_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221020_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221020_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221020_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221021_06-07_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221021_06-07_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221021_08-09_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221021_08-09_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221021_17-18_count": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "3junction_221021_17-18_speed": {
     "port": 50060,
     "dimensions": 44,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221008_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221008_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221008_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221008_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221008_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221008_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221009_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221009_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221009_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221009_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221009_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221009_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221010_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221010_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221010_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221010_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221010_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221010_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221011_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221011_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221011_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221011_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221011_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221011_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221012_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221012_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221012_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221012_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221012_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221012_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221013_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221013_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221013_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221013_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221013_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221013_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221014_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221014_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221014_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221014_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221014_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221014_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221015_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221015_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221015_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221015_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221015_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221015_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221016_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221016_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221016_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221016_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221016_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221016_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221017_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221017_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221017_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221017_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221017_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221017_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221018_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221018_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221018_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221018_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221018_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221018_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221019_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221019_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221019_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221019_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221019_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221019_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221020_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221020_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221020_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221020_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221020_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221020_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221021_06-07_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221021_06-07_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221021_08-09_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221021_08-09_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221021_17-18_count": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "4smallRegion_221021_17-18_speed": {
     "port": 50060,
     "dimensions": 151,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221008_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221008_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221008_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221008_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221008_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221008_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221009_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221009_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221009_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221009_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221009_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221009_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221010_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221010_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221010_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221010_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221010_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221010_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221011_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221011_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221011_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221011_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221011_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221011_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221012_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221012_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221012_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221012_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221012_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221012_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221013_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221013_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221013_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221013_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221013_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221013_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221014_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221014_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221014_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221014_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221014_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221014_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221015_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221015_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221015_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221015_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221015_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221015_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221016_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221016_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221016_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221016_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221016_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221016_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221017_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221017_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221017_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221017_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221017_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221017_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221018_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221018_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221018_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221018_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221018_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221018_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221019_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221019_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221019_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221019_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221019_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221019_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221020_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221020_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221020_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221020_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221020_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221020_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221021_06-07_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221021_06-07_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221021_08-09_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221021_08-09_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221021_17-18_count": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   },
   "5fullRegion_221021_17-18_speed": {
     "port": 50060,
     "dimensions": 10100,
-    "type": "purely_integer"
+    "type": "purely_integer",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ]
   }
 }

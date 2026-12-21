@@ -75,4 +75,27 @@ def test_deterministic_benchmark_is_actually_deterministic(client, benchmark, re
     second = client.evaluate_point(benchmark["name"], point).objectives[0].value
     assert first == second, (
         f"{benchmark['name']} is declared deterministic but returned {first!r} "
-        f"then {second!r}; add it to STOCHASTIC in tests/benchmarks.py")
+        f"then {second!r}; mark it `stochastic` in benchmark-registry.json")
+
+
+@pytest.mark.e2e
+def test_metadata_matches_what_the_benchmark_reports(client, benchmark):
+    """The front door's metadata must describe what evaluate_point returns.
+
+    Fleet-wide enforcement that registry metadata names cannot drift from
+    evaluation names: every benchmark this suite drives is checked here (BO4Mob
+    is represented per network, as everywhere else in this suite).
+    """
+    name = benchmark["name"]
+    metadata = client.get_benchmark_metadata(name)
+    result = client.evaluate_point(name, _point(benchmark))
+
+    assert metadata.name == name
+    assert [o.name for o in metadata.objectives] == [o.name for o in result.objectives], (
+        f"{name}: metadata declares objectives "
+        f"{[o.name for o in metadata.objectives]} but evaluation reported "
+        f"{[o.name for o in result.objectives]}")
+    assert [c.name for c in metadata.constraints] == [c.name for c in result.constraints], (
+        f"{name}: metadata declares constraints "
+        f"{[c.name for c in metadata.constraints]} but evaluation reported "
+        f"{[c.name for c in result.constraints]}")

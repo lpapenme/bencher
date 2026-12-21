@@ -11,9 +11,8 @@ import grpc
 import pytest
 from bencherscaffold.client import BencherClient
 from bencherscaffold.protoclasses.bencher_pb2 import EvaluationResult, Value, ValueType
-from conftest import EchoSecondLevel, front_door, second_level_service
-
 from bencherserver.server import BencherServer
+from conftest import EchoSecondLevel, front_door, request_for, second_level_service
 
 
 def _point(n, fill=0.5):
@@ -84,8 +83,18 @@ def test_an_unknown_benchmark_is_rejected(echo_service):
         server.register_stub(["known"], host, port)
         with front_door(server) as door:
             client = BencherClient(address="127.0.0.1", port=door, max_retries=1)
-            with pytest.raises(grpc.RpcError):
+            with pytest.raises(grpc.RpcError) as excinfo:
                 client.evaluate_point("not-registered", _point(1))
+            # Unknown names are permanent errors: NOT_FOUND, so
+            # clients can fail fast instead of retrying.
+            assert excinfo.value.code() == grpc.StatusCode.NOT_FOUND
+
+
+def test_an_unknown_benchmark_raises_key_error_in_process():
+    """Without a gRPC context there is nothing to abort; raise KeyError."""
+    server = BencherServer()
+    with pytest.raises(KeyError, match="not found"):
+        server.evaluate_point(request_for("not-registered", [0.5]))
 
 
 def test_a_failing_service_surfaces_as_an_error_not_a_hang(echo_service):

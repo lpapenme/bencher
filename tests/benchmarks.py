@@ -29,17 +29,6 @@ FILL_BY_TYPE = {
     "mixed": ("CONTINUOUS", 1),
 }
 
-# Benchmarks whose value legitimately changes between identical calls, so no
-# golden can be pinned until BenchmarkRequest.random_seed is threaded through.
-# Everything else is expected to be reproducible.
-STOCHASTIC = {
-    "pestcontrol",
-    "rover",
-    "robotpushing",
-    "mujoco-ant", "mujoco-hopper", "mujoco-walker",
-    "mujoco-halfcheetah", "mujoco-swimmer", "mujoco-humanoid",
-}
-
 # Too slow or too large to run on every sweep. Dimensionality is a decent proxy
 # (a fresh LassoBench problem is built per evaluation, and a MuJoCo rollout
 # scales with the policy size), plus a few known-slow small ones.
@@ -69,6 +58,14 @@ def _bo4mob_representatives(registry: dict) -> set:
 
 def load_registry() -> dict:
     return json.loads(REGISTRY_PATH.read_text())
+
+
+# Derived from the registry's `stochastic` keys.
+STOCHASTIC = {
+    name
+    for name, props in load_registry().items()
+    if props.get("stochastic", False)
+}
 
 
 def all_benchmarks(registry: dict | None = None) -> list[dict]:

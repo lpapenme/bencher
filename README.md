@@ -258,6 +258,44 @@ result = client.evaluate_point(
 print(f"Result: {result}")
 ```
 
+### Benchmark metadata and constraints
+
+`get_benchmark_metadata` (bencherscaffold 0.7.1 and later) returns what is fixed
+about a benchmark: its dimensions, type, objectives, constraints, and whether it is
+stochastic. It does not change between calls, so fetch it once at the start of a run.
+
+Evaluations report only raw constraint values. The bounds that decide feasibility are
+in the metadata: a value `c` is feasible when `lower <= c <= upper`, and a bound that
+is not set means unbounded on that side.
+
+> [!IMPORTANT]
+> Always check `HasField('lower')` and `HasField('upper')` before using a bound. An
+> unset bound reads as `0.0` rather than raising an error, so skipping the check
+> silently gives wrong feasibility results. For example, a constraint with only
+> `upper = 5` would be treated as `0 <= c <= 5`.
+
+To check whether a point is feasible:
+
+```python
+metadata = client.get_benchmark_metadata('gramacy')
+
+point = [Value(type=ValueType.CONTINUOUS, value=0.5) for _ in range(metadata.dimensions)]
+result = client.evaluate_point(benchmark_name='gramacy', point=point)
+
+def is_feasible(spec, value):
+    above_lower = not spec.HasField('lower') or value >= spec.lower
+    below_upper = not spec.HasField('upper') or value <= spec.upper
+    return above_lower and below_upper
+
+values = {constraint.name: constraint.value for constraint in result.constraints}
+feasible = all(is_feasible(spec, values[spec.name]) for spec in metadata.constraints)
+```
+
+`dimensions` is also unset for benchmarks that accept any dimension (`bbob-*`, `pbo-*`).
+For multi-objective benchmarks, each entry in `metadata.objectives` carries a
+`reference_point_coordinate`, its coordinate of the default hypervolume reference point.
+All objectives are minimized.
+
 ### Available Benchmarks
 
 The urban mobility benchmarks (`1ramp_*`, `2corridor_*`, etc.) follow a templated naming convention:
@@ -283,9 +321,6 @@ marks them. `BenchmarkRequest` carries an optional `random_seed` (bencherscaffol
 ```python
 client.evaluate_point(benchmark_name='mujoco-swimmer', point=point, random_seed=7)
 ```
-
-Note - `pestcontrol` is still stochastic with no way to seed it through
-the API, so repeated calls will differ. Seeding it is open work.
 
 **Seeded rollouts are reproducible on one machine, not across architectures.**
 The physics simulations amplify floating-point differences, so the same seed on
