@@ -5381,5 +5381,37 @@
         "name": "f0"
       }
     ]
+  },
+  "pressure-vessel": {
+    "port": 50061,
+    "dimensions": 4,
+    "type": "purely_continuous",
+    "objectives": [
+      {
+        "name": "f0"
+      }
+    ],
+    "constraints": [
+      {
+        "name": "g0",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g1",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g2",
+        "type": "inequality",
+        "upper": 0.0
+      },
+      {
+        "name": "g3",
+        "type": "inequality",
+        "upper": 0.0
+      }
+    ]
   }
 }
