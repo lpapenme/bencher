@@ -5,16 +5,34 @@ architecture check out of __init__ -- pestcontrol is pure numpy and has no
 business being unreachable on an arm64 laptop.
 """
 
+import json
+from pathlib import Path
+
 import numpy as np
 import pytest
-from bencherscaffold.protoclasses.bencher_pb2 import ConstraintType, EvaluationResult
-
+from bencherscaffold.protoclasses.bencher_pb2 import EvaluationResult
 from nodependencybenchmark.main import (
     BENCHMARKS,
     NoDependencyServiceServicer,
     _pest_control_score,
     mopta_executable_basename,
 )
+
+REGISTRY_PATH = (
+    Path(__file__).resolve().parents[2] / "BencherServer" / "benchmark-registry.json"
+)
+
+
+def _declared_metadata(name):
+    """The BENCHMARKS entry with the registry's defaults applied."""
+    entry = BENCHMARKS[name]
+    return {
+        "dimensions": entry["dimensions"],
+        "type": entry["type"],
+        "objectives": entry["objectives"],
+        "constraints": entry.get("constraints", []),
+        "stochastic": entry.get("stochastic", False),
+    }
 
 
 @pytest.fixture
@@ -130,10 +148,10 @@ class TestGramacy:
         g0, g1 = (c.value for c in result.constraints)
         assert abs(g0) < 1e-3 and g1 < 0
 
-    def test_constraints_are_named_inequalities(self, servicer):
+    def test_constraints_are_named(self, servicer):
+        """Names only: feasibility bounds live in the declared metadata."""
         result = servicer.evaluate("gramacy", np.array([0.5, 0.5]))
         assert [c.name for c in result.constraints] == ["g0", "g1"]
-        assert all(c.type == ConstraintType.INEQUALITY for c in result.constraints)
 
     def test_wrong_dimension_is_rejected(self, servicer):
         with pytest.raises(ValueError, match="does not match expected shape"):
@@ -165,14 +183,19 @@ class TestMopta08Constrained:
 
     def test_every_constraint_is_reported(self, stubbed):
         result = stubbed.evaluate("mopta08-constrained", np.zeros(124))
-        assert [c.value for c in result.constraints] == pytest.approx(
-            self.CONSTRAINTS
-        )
+        assert [c.value for c in result.constraints] == pytest.approx(self.CONSTRAINTS)
 
-    def test_constraints_are_named_inequalities(self, stubbed):
+    def test_constraints_are_named(self, stubbed):
+        """Names only: feasibility bounds live in the declared metadata."""
         result = stubbed.evaluate("mopta08-constrained", np.zeros(124))
         assert [c.name for c in result.constraints] == [f"g{i}" for i in range(68)]
-        assert all(c.type == ConstraintType.INEQUALITY for c in result.constraints)
+
+    def test_constraint_names_match_the_declaration(self, stubbed):
+        result = stubbed.evaluate("mopta08-constrained", np.zeros(124))
+        declared = _declared_metadata("mopta08-constrained")
+        assert [c.name for c in result.constraints] == [
+            c["name"] for c in declared["constraints"]
+        ]
 
     def test_unconstrained_variant_folds_violations_into_the_objective(self, stubbed):
         """mopta08 keeps its penalty form: value + 10 * sum of positive g."""
@@ -184,3 +207,33 @@ class TestMopta08Constrained:
         """Checked before the binary is needed, so this runs on any architecture."""
         with pytest.raises(ValueError, match="does not match expected shape"):
             servicer.evaluate("mopta08-constrained", np.ones(3))
+
+
+class TestMetadataDeclarations:
+    """The declared metadata is what the server serves via
+    get_benchmark_metadata, so it must agree with both the registry and what
+    evaluate() actually reports. This is the consistency check that stops
+    metadata names drifting from evaluation names."""
+
+    def test_declarations_match_the_registry(self):
+        registry = json.loads(REGISTRY_PATH.read_text())
+        for name in BENCHMARKS:
+            declared = _declared_metadata(name)
+            entry = registry[name]
+            assert entry["dimensions"] == declared["dimensions"], name
+            assert entry["type"] == declared["type"], name
+            assert entry["objectives"] == declared["objectives"], name
+            assert entry.get("constraints", []) == declared["constraints"], name
+            assert entry.get("stochastic", False) == declared["stochastic"], name
+
+    @pytest.mark.parametrize("name", ["gramacy", "pestcontrol"])
+    def test_evaluation_names_match_the_declarations(self, servicer, name):
+        dimensions = BENCHMARKS[name]["dimensions"]
+        result = servicer.evaluate(name, np.zeros(dimensions), seed=0)
+        declared = _declared_metadata(name)
+        assert [o.name for o in result.objectives] == [
+            o["name"] for o in declared["objectives"]
+        ]
+        assert [c.name for c in result.constraints] == [
+            c["name"] for c in declared["constraints"]
+        ]

@@ -1,19 +1,21 @@
 """Guards benchmark-registry.json against drift from the services.
 
 The registry is the only thing the front door advertises (BencherServer/main.py
-reads it to build one stub per (host, port)), but nothing at runtime validates
-it: `dimensions` and `type` are read by no runtime code, so a wrong entry would
-otherwise surface only as an AssertionError inside a family service at RPC time.
+reads it to build one stub per (host, port)), and it is what get_benchmark_metadata
+serves to clients. Nothing at runtime validates it, so a wrong entry would
+otherwise surface only inside a family service at RPC time, or as wrong metadata
+handed to a client.
 
 Each service now declares its own benchmarks, dimensionality and type, so these
-tests can cross-check the two against each other statically.
+tests can cross-check the two against each other statically. The schema test
+also enforces the metadata rules BencherServer/README.md documents: feasibility
+bounds that make sense, and reference points set on all objectives or none.
 """
 import re
 
 import pytest
-
 from benchmarks import STOCHASTIC
-from conftest import (REPO_ROOT, declared_specs, dispatch_names, registry_by_port, rel)
+from conftest import REPO_ROOT, declared_specs, dispatch_names, registry_by_port, rel
 
 # Ports the front door knows how to override via env vars
 # (BencherServer/src/bencherserver/main.py:18-38).
@@ -47,11 +49,24 @@ BO4MOB_MAIN = "BO4MobBenchmark/src/bo4mobbenchmark/main.py"
 
 
 def test_registry_entries_have_the_expected_schema(registry):
+    """Required keys on every entry: port, dimensions, type, objectives.
+
+    objectives is required so a multi-objective benchmark cannot silently
+    inherit the single-f0 default; constraints and stochastic are optional and
+    default to empty and false (see BencherServer's metadata_from_registry_entry).
+    """
+    required = {"port", "dimensions", "type", "objectives"}
+    optional = {"constraints", "stochastic"}
     bad = []
     for name, props in registry.items():
-        if set(props) != {"port", "dimensions", "type"}:
-            bad.append(f"{name}: unexpected keys {sorted(props)}")
-        elif props["port"] not in KNOWN_PORTS:
+        keys = set(props)
+        if missing := required - keys:
+            bad.append(f"{name}: missing required keys {sorted(missing)}")
+        if unexpected := keys - required - optional:
+            bad.append(f"{name}: unexpected keys {sorted(unexpected)}")
+        if missing:
+            continue  # the checks below read the required keys
+        if props["port"] not in KNOWN_PORTS:
             bad.append(f"{name}: port {props['port']} has no env-var override mapping")
         elif props["type"] not in VALID_TYPES:
             bad.append(f"{name}: unknown type {props['type']!r}")
@@ -59,7 +74,125 @@ def test_registry_entries_have_the_expected_schema(registry):
                   (isinstance(props["dimensions"], int) and props["dimensions"] > 0)):
             bad.append(f"{name}: dimensions must be a positive int or null, "
                        f"got {props['dimensions']!r}")
+        elif "stochastic" in props and not isinstance(props["stochastic"], bool):
+            bad.append(f"{name}: stochastic must be a bool, "
+                       f"got {props['stochastic']!r}")
+        bad += [f"{name}: {p}" for p in _objective_problems(props["objectives"])]
+        bad += [f"{name}: {p}" for p in _constraint_problems(props.get("constraints", []))]
     assert not bad, "malformed registry entries:\n" + "\n".join(bad)
+
+
+def _is_number(value) -> bool:
+    """int or float, but not bool (which isinstance(..., int) would accept)."""
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def _duplicate_names(entries: list) -> list[str]:
+    """Names used by more than one entry. Entries without a name are skipped:
+    the callers already report those."""
+    names = [e["name"] for e in entries if isinstance(e, dict) and "name" in e]
+    return sorted({n for n in names if names.count(n) > 1})
+
+
+def _objective_problems(objectives) -> list[str]:
+    """Why an entry's objectives are malformed; empty when they are fine.
+
+    A hypervolume reference point is one vector over all objectives, so a
+    reference_point_coordinate on some objectives but not others has no meaning.
+    """
+    if not isinstance(objectives, list) or not objectives:
+        return ["objectives must be a non-empty list"]
+    problems = []
+    for entry in objectives:
+        if not isinstance(entry, dict) or not isinstance(entry.get("name"), str):
+            problems.append(f"objective {entry!r} needs a string name")
+            continue
+        if set(entry) - {"name", "reference_point_coordinate"}:
+            problems.append(f"objective {entry['name']!r} has unexpected keys "
+                            f"{sorted(set(entry) - {'name', 'reference_point_coordinate'})}")
+        if "reference_point_coordinate" in entry and not _is_number(entry["reference_point_coordinate"]):
+            problems.append(f"objective {entry['name']!r} reference_point_coordinate must be a number")
+    if duplicates := _duplicate_names(objectives):
+        problems.append(f"duplicate objective names {duplicates}")
+    with_reference = [isinstance(e, dict) and "reference_point_coordinate" in e for e in objectives]
+    if any(with_reference) and not all(with_reference):
+        problems.append("reference_point_coordinate must be set on every objective or on none")
+    return problems
+
+
+def _constraint_problems(constraints) -> list[str]:
+    """Why an entry's constraints are malformed; empty when they are fine.
+
+    A constraint is feasible when lower <= c <= upper, so one with neither
+    bound would always be feasible. An equality constraint sets both bounds
+    (lower == upper, or a tolerance band), as the proto's ConstraintSpec says.
+    """
+    if not isinstance(constraints, list):
+        return ["constraints must be a list"]
+    problems = []
+    for entry in constraints:
+        if not isinstance(entry, dict) or not isinstance(entry.get("name"), str):
+            problems.append(f"constraint {entry!r} needs a string name")
+            continue
+        label = f"constraint {entry['name']!r}"
+        if set(entry) - {"name", "type", "lower", "upper"}:
+            problems.append(f"{label} has unexpected keys "
+                            f"{sorted(set(entry) - {'name', 'type', 'lower', 'upper'})}")
+        if entry.get("type") not in ("inequality", "equality"):
+            problems.append(f"{label} type must be 'inequality' or 'equality', "
+                            f"got {entry.get('type')!r}")
+        bounds = {b: entry[b] for b in ("lower", "upper") if b in entry}
+        if any(not _is_number(v) for v in bounds.values()):
+            problems.append(f"{label} bounds must be numbers, got {bounds!r}")
+            continue
+        if not bounds:
+            problems.append(f"{label} has no bounds, so it is always feasible")
+        elif len(bounds) == 2 and bounds["lower"] > bounds["upper"]:
+            problems.append(f"{label} has lower {bounds['lower']} > upper {bounds['upper']}")
+        if entry.get("type") == "equality" and len(bounds) != 2:
+            problems.append(f"{label} is an equality constraint, so it needs "
+                            "both lower and upper")
+    if duplicates := _duplicate_names(constraints):
+        problems.append(f"duplicate constraint names {duplicates}")
+    return problems
+
+
+@pytest.mark.parametrize("objectives, expected", [
+    ([{"name": "f0"}], None),
+    ([{"name": "f0", "reference_point_coordinate": 1.0}, {"name": "f1", "reference_point_coordinate": 2}], None),
+    ([], "non-empty"),
+    ([{"name": "f0"}, {"name": "f0"}], "duplicate objective names"),
+    ([{"name": "f0", "reference_point_coordinate": 1.0}, {"name": "f1"}], "every objective or on none"),
+    ([{"name": "f0", "reference_point_coordinate": True}], "must be a number"),
+    ([{"name": "f0", "weight": 1}], "unexpected keys"),
+])
+def test_objective_rules(objectives, expected):
+    """The registry holds no multi-objective benchmark yet, so pin the rules here."""
+    problems = _objective_problems(objectives)
+    if expected is None:
+        assert problems == []
+    else:
+        assert any(expected in p for p in problems), problems
+
+
+@pytest.mark.parametrize("constraints, expected", [
+    ([{"name": "g0", "type": "inequality", "upper": 0.0}], None),
+    ([{"name": "g0", "type": "inequality", "lower": 5, "upper": 10}], None),
+    ([{"name": "h0", "type": "equality", "lower": 0.0, "upper": 0.0}], None),
+    ([{"name": "g0", "type": "inequality"}], "always feasible"),
+    ([{"name": "g0", "type": "inequality", "lower": 2, "upper": 1}], "lower 2 > upper 1"),
+    ([{"name": "h0", "type": "equality", "upper": 0.0}], "needs both lower and upper"),
+    ([{"name": "g0", "type": "less_than", "upper": 0.0}], "type must be"),
+    ([{"name": "g0", "type": "inequality", "upper": "0"}], "must be numbers"),
+    ([{"name": "g0", "type": "inequality", "upper": 0.0}] * 2, "duplicate constraint names"),
+])
+def test_constraint_rules(constraints, expected):
+    """No registry entry has an equality or two-sided constraint yet, so pin the rules here."""
+    problems = _constraint_problems(constraints)
+    if expected is None:
+        assert problems == []
+    else:
+        assert any(expected in p for p in problems), problems
 
 
 @pytest.mark.parametrize("port", sorted(STATIC_FAMILIES), ids=lambda p: str(p))

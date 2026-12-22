@@ -85,9 +85,9 @@ def build_server(
         announce: bool = True,
 ) -> BencherServer:
     """A BencherServer with one stub registered per (host, port) target."""
-    server = BencherServer()
-    for (host, port), benchmarks in resolve_targets(
-            registry if registry is not None else load_registry(), env).items():
+    registry = registry if registry is not None else load_registry()
+    server = BencherServer(registry=registry)
+    for (host, port), benchmarks in resolve_targets(registry, env).items():
         if announce:
             print(f"registering {benchmarks} on {grpc_target(host, port)}")
         server.register_stub(benchmarks, host, port)

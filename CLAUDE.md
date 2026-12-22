@@ -16,6 +16,8 @@ Request flow:
 2. `BencherServer.serve()` reads `BencherServer/benchmark-registry.json` and registers a gRPC stub for every `{benchmark_name → (host, port)}` entry.
 3. Each per-family service is a `DualStackGRCPService` (from `bencherscaffold`) that owns one internal port and dispatches by `request.benchmark.name` via a local `benchmark_map`.
 
+`get_benchmark_metadata` is the exception: `BencherServer` answers it from the registry itself, without calling the family service, so it works even when that service is down. Evaluations carry only values; feasibility bounds, objective names, hypervolume reference points and `stochastic` live in the registry entry.
+
 Current port allocation (from `benchmark-registry.json`):
 
 | Port  | Family / package                  |
@@ -30,7 +32,7 @@ Current port allocation (from `benchmark-registry.json`):
 | 50059 | `IOHBenchmarks` (bbob-*, pbo-*, graph-*) |
 | 50060 | `BO4MobBenchmark` (urban mobility)|
 
-**When adding or renaming a benchmark, you must update `BencherServer/benchmark-registry.json` — the front door only advertises what's listed there.** `dimensions: any` benchmarks (bbob, pbo) are represented per-instance in the registry by the IOH service itself.
+**When adding or renaming a benchmark, you must update `BencherServer/benchmark-registry.json` — the front door only advertises what's listed there.** Every entry needs `objectives`, and constrained benchmarks need `constraints` with their bounds; `BencherServer/README.md` describes every field and the rules Tier 0 enforces. `dimensions: any` benchmarks (bbob, pbo) are represented per-instance in the registry by the IOH service itself.
 
 Input convention: clients send `Value`s in `[0, 1]` (or as ints for binary/integer/categorical). Each service rescales to its native domain in its `evaluate()` method (e.g. `LassoServiceServicer.evaluate` does `x = 2*x - 1` for `[-1, 1]`). When adding a benchmark, replicate this normalization contract.
 

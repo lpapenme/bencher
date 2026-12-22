@@ -11,7 +11,7 @@ from bencherscaffold.protoclasses import bencher_pb2
 from conftest import REPO_ROOT, package_dirs, parse, rel, service_main_files
 
 # Scaffold message types the services construct directly.
-CONSTRUCTED_MESSAGES = ("EvaluationResult", "ObjectiveValue", "Constraint")
+CONSTRUCTED_MESSAGES = ("EvaluationResult", "ObjectiveValue", "ConstraintValue")
 
 # Every service reports a single objective under this name. Keeping it uniform is
 # what lets a client do `result.objectives[0]` without knowing the family.
@@ -23,7 +23,7 @@ def _fields(message_name: str) -> set[str]:
 
 
 def _construction_calls(path):
-    """Every `EvaluationResult(...)` / `ObjectiveValue(...)` / `Constraint(...)` call."""
+    """Every `EvaluationResult(...)` / `ObjectiveValue(...)` / `ConstraintValue(...)` call."""
     for node in ast.walk(parse(path)):
         if (isinstance(node, ast.Call)
                 and isinstance(node.func, ast.Name)
@@ -108,6 +108,7 @@ def test_evaluation_result_shape_is_what_services_assume():
     """
     assert _fields("EvaluationResult") == {"objectives", "constraints"}
     assert _fields("ObjectiveValue") == {"name", "value"}
+    assert _fields("ConstraintValue") == {"name", "value"}
 
 
 def _locked_scaffold_version(pyproject_dir) -> str | None:
@@ -160,7 +161,8 @@ def test_hasfield_names_exist_on_the_installed_scaffold(path):
     """
     known = set()
     for message in ("BenchmarkRequest", "EvaluationResult", "ObjectiveValue",
-                    "Constraint", "Benchmark", "Point", "Value"):
+                    "ConstraintValue", "Benchmark", "Point", "Value",
+                    "BenchmarkMetadata", "ObjectiveSpec", "ConstraintSpec"):
         descriptor = getattr(bencher_pb2, message, None)
         if descriptor is not None:
             known |= {f.name for f in descriptor.DESCRIPTOR.fields}

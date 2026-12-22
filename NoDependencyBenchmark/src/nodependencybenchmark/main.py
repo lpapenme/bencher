@@ -9,8 +9,7 @@ from platform import machine
 
 from bencherscaffold.protoclasses.bencher_pb2 import (
     BenchmarkRequest,
-    Constraint,
-    ConstraintType,
+    ConstraintValue,
     EvaluationResult,
     ObjectiveValue,
 )
@@ -30,14 +29,51 @@ else:
     directory_file_descriptor = tempfile.TemporaryDirectory()
     directory_name = directory_file_descriptor.name
 
+def _inequality_constraints(prefix: str, n: int, upper: float = 0.0) -> list[dict]:
+    """Constraint declarations for the common g_i(x) <= upper case.
+
+    Dicts shaped like the registry's constraint entries, so the metadata this
+    service declares can be cross-checked against benchmark-registry.json.
+    """
+    return [
+        {"name": f"{prefix}{i}", "type": "inequality", "upper": upper}
+        for i in range(n)
+    ]
+
+
 # The benchmarks this service serves, as data. One declarative mapping per
 # service keeps benchmark-registry.json checkable without importing anything
-# (see tests/test_registry.py).
+# (see tests/test_registry.py). objectives/constraints/stochastic mirror the
+# registry's metadata keys; the package's own tests cross-check the full
+# mapping against the registry at runtime (the static parser only reads
+# constant fields, so list-valued declarations are checked there instead).
 BENCHMARKS = {
-    "mopta08": {"dimensions": 124, "type": "purely_continuous"},
-    "mopta08-constrained": {"dimensions": 124, "type": "purely_continuous"},
-    "pestcontrol": {"dimensions": 25, "type": "purely_categorical"},
-    "gramacy": {"dimensions": 2, "type": "purely_continuous"},
+    "mopta08": {
+        "dimensions": 124,
+        "type": "purely_continuous",
+        "objectives": [{"name": "f0"}],
+    },
+    "mopta08-constrained": {
+        "dimensions": 124,
+        "type": "purely_continuous",
+        "objectives": [{"name": "f0"}],
+        "constraints": _inequality_constraints("g", 68),
+    },
+    "pestcontrol": {
+        "dimensions": 25,
+        "type": "purely_categorical",
+        "objectives": [{"name": "f0"}],
+        "stochastic": True,
+    },
+    "gramacy": {
+        "dimensions": 2,
+        "type": "purely_continuous",
+        "objectives": [{"name": "f0"}],
+        "constraints": [
+            {"name": "g0", "type": "inequality", "upper": 0.0},
+            {"name": "g1", "type": "inequality", "upper": 0.0},
+        ],
+    },
 }
 
 SUPPORTED_BENCHMARKS = list(BENCHMARKS)
@@ -141,8 +177,8 @@ def _gramacy(x: np.ndarray) -> EvaluationResult:
     return EvaluationResult(
         objectives=[ObjectiveValue(name="f0", value=f)],
         constraints=[
-            Constraint(name="g0", type=ConstraintType.INEQUALITY, value=float(g0)),
-            Constraint(name="g1", type=ConstraintType.INEQUALITY, value=float(g1)),
+            ConstraintValue(name="g0", value=float(g0)),
+            ConstraintValue(name="g1", value=float(g1)),
         ],
     )
 
@@ -258,8 +294,10 @@ class NoDependencyServiceServicer(DualStackGRCPService):
         that are stochastic; it is threaded from BenchmarkRequest.random_seed.
 
         Every benchmark builds its own EvaluationResult. Constrained benchmarks
-        fill `constraints`; inequality constraints are feasible iff value <= 0.
-        Unconstrained benchmarks leave the field unset, which protobuf reads as empty.
+        fill `constraints` with raw values; the feasibility bounds live in the
+        BENCHMARKS metadata above (mirrored in benchmark-registry.json and
+        served by the server's `get_benchmark_metadata` method). Unconstrained
+        benchmarks leave the field unset, which protobuf reads as empty.
         """
         if name not in BENCHMARKS:
             raise ValueError(
@@ -323,7 +361,7 @@ class NoDependencyServiceServicer(DualStackGRCPService):
         return EvaluationResult(
             objectives=[ObjectiveValue(name="f0", value=value)],
             constraints=[
-                Constraint(name=f"g{i}", type=ConstraintType.INEQUALITY, value=float(g))
+                ConstraintValue(name=f"g{i}", value=float(g))
                 for i, g in enumerate(constraints)
             ],
         )
